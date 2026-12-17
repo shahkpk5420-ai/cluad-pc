@@ -1,0 +1,9 @@
+{
+  "name": "cloud pc",
+  "image": "mcr.microsoft.com/devcontainer/base:ubuntu",
+  "features": {
+    "ghcr.oi/devcontainers/feactures/desktop-lite:1": {}
+  },
+  "forwardports":[6080],
+  "hostrequirements":{ "cpus":4 }
+}
